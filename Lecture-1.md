@@ -65,3 +65,15 @@ DL: every morpheme is a vector; combine prefix-, stem-, suffix-vectors into one 
 ## Word vectors
 
 DL: Learn certain words are related to certain other words. Map words into a vector space.
+
+## Syntax
+
+Traditional: phrases like NP, VP, PP, etc.
+
+DL: every word and every phrase is a vector. Combines multiple vectors into one vector. Socher et. al. 2011.
+
+## Semantics
+
+Traditional: lambda calculus, carefully engineered. No notions of similarity or fuzziness of language. "Mary likes Sally" vs. "Mary and Sally enjoy hanging out together" cannot be represented as having similar meanings.
+
+DL: every word, phrase, and logical expression is a vector. Combines multiple vectors into one vector. We can make huge gains in the entailment problem. Bowman et. al. 2014.
