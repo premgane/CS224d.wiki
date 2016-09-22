@@ -43,7 +43,7 @@ Improved performance, first in speech & vision, then in NLP. Reasons:
 # Breakthroughs
 
 1. Take large datasets of speech, predict phonemes and words.
-1. Up until around 2013, most DL groups were focusing on computer vision. "ImageNet Classification with Deep Convolutional Neural Networks" by Krizhevsky et. al., 2012.
+1. Up until around 2013, most DL groups were focusing on computer vision. "ImageNet Classification with Deep Convolutional Neural Networks" by Krizhevsky et al., 2012.
 1. Deep NLP. Take goals of NLP and use DL methods to solve them end-to-end.
   1. Levels: speech, morphology, syntax, semantics
   1. Applications: Machine Translation, Sentiment, Question-Answering
@@ -60,7 +60,7 @@ DL: predict phonemes/words from sound features and represent them as vectors. No
 
 Traditional: Morphemes. Prefixes, stems, suffixes.
 
-DL: every morpheme is a vector; combine prefix-, stem-, suffix-vectors into one vector. Thang et. al. 2013.
+DL: every morpheme is a vector; combine prefix-, stem-, suffix-vectors into one vector. Thang et al. 2013.
 
 ## Word vectors
 
@@ -70,10 +70,39 @@ DL: Learn certain words are related to certain other words. Map words into a vec
 
 Traditional: phrases like NP, VP, PP, etc.
 
-DL: every word and every phrase is a vector. Combines multiple vectors into one vector. Socher et. al. 2011.
+DL: every word and every phrase is a vector. Combines multiple vectors into one vector. Socher et al. 2011.
 
 ## Semantics
 
 Traditional: lambda calculus, carefully engineered. No notions of similarity or fuzziness of language. "Mary likes Sally" vs. "Mary and Sally enjoy hanging out together" cannot be represented as having similar meanings.
 
-DL: every word, phrase, and logical expression is a vector. Combines multiple vectors into one vector. We can make huge gains in the entailment problem. Bowman et. al. 2014.
+DL: every word, phrase, and logical expression is a vector. Combines multiple vectors into one vector. We can make huge gains in the entailment problem. Can even learn transitive logic. Bowman et al. 2014.
+
+# Applications
+
+## Sentiment Analysis
+
+Traditional: curated sentiment dictionaries. Bag of words representations. Hand-designed negation features.
+
+DL: Same model as above: represent words, phrases, sentences, as vectors. Recursive Neural Network.
+
+## Question Answering
+
+Traditional: lots of feature engineering. Capture world and other knowledge. Regex. Berant et al., 2014.
+
+DL: Same DL model can be used. Facts are stored/represented in vectors somehow.
+
+## Machine Translation
+
+Traditional: Lots of different techniques. Usually large, complex systems. Maybe even interlingua.
+
+DL: Vectors act as the interlingua. E.g., "Sequence to Sequence Learning with Neural Networks" by Sutskever et al., 2014; Luong et al., 2016.
+
+Metamind's [Dynamic Memory Network](https://www.metamind.io/dmn) website can do:
+- sentiment analysis
+- parts of speech tagging
+- named entity recognition
+
+# Next up
+
+How to represent words as vectors.
