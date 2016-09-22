@@ -31,3 +31,37 @@ Manually designing features is hard. Learned features are easy to adapt, fast to
 DL is flexible, universal, learnable framework for representing real-world data/knowledge.
 
 DL can learn in both an unsupervised and a supervised way.
+
+## Why is it relevant now?
+
+Improved performance, first in speech & vision, then in NLP. Reasons:
+
+- DL benefits from lots of data.
+- Faster machines and multicore CPU/GPU. Deep learning is highly parallelizable.
+- New models, algorithms, ideas.
+
+# Breakthroughs
+
+1. Take large datasets of speech, predict phonemes and words.
+1. Up until around 2013, most DL groups were focusing on computer vision. "ImageNet Classification with Deep Convolutional Neural Networks" by Krizhevsky et. al., 2012.
+1. Deep NLP. Take goals of NLP and use DL methods to solve them end-to-end.
+  1. Levels: speech, morphology, syntax, semantics
+  1. Applications: Machine Translation, Sentiment, Question-Answering
+
+# Layers/Levels of NLP representation
+
+## Phonology
+
+Traditional: Phonemes.
+
+DL: predict phonemes/words from sound features and represent them as vectors. No need to make fine distinctions between phonemes.
+
+## Morphology
+
+Traditional: Morphemes. Prefixes, stems, suffixes.
+
+DL: every morpheme is a vector; combine prefix-, stem-, suffix-vectors into one vector. Thang et. al. 2013.
+
+## Word vectors
+
+DL: Learn certain words are related to certain other words. Map words into a vector space.
